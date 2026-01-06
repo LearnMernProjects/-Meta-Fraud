@@ -1,4 +1,4 @@
-"ACE-DML (Attention-Cost-Ensemble Deep Meta-Learning) addresses a 
+ACE-DML (Attention-Cost-Ensemble Deep Meta-Learning) addresses a 
 critical challenge in modern fraud detection: identifying fraudulent 
 transactions in extreme class imbalance scenarios (1:1000+ ratios) where 
 traditional ML approaches fail catastrophically. 
@@ -24,4 +24,4 @@ Performance Metrics:
 The framework includes 8,500+ lines of production-ready Python code, 
 38,350+ words of comprehensive documentation, and is publication-ready 
 for top-tier ML venues (NeurIPS, ICML, ICDM). Open-source distribution 
-and real-world deployment showcase its practical value."
+and real-world deployment showcase its practical value.

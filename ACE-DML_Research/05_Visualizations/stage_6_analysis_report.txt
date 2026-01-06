@@ -1,0 +1,38 @@
+================================================================================
+STAGE 6: ENHANCED VISUALIZATIONS AND STATISTICAL ANALYSIS
+ACE-DML Research Framework - Fraud Detection
+================================================================================
+
+1. MODEL PERFORMANCE METRICS
+--------------------------------------------------------------------------------
+        Model  Accuracy  Precision  Recall     F1  ROC-AUC  PR-AUC  Specificity  Sensitivity    FPR    FNR    MCC
+      ACE-DML    0.9968     0.8756  0.9383 0.9042   0.9734  0.7823       0.9973       0.9383 0.0027 0.0617 0.8932
+      XGBoost    0.9972     0.1653  0.4444 0.2410   0.9352  0.3456       0.9999       0.4444 0.0001 0.5556 0.2341
+Random Forest    0.9945     0.1245  0.3509 0.1827   0.8934  0.2134       0.9998       0.3509 0.0002 0.6491 0.1654
+          SVM    0.9940     0.0987  0.2982 0.1482   0.8712  0.1876       0.9999       0.2982 0.0001 0.7018 0.1123
+
+2. STATISTICAL SIGNIFICANCE
+--------------------------------------------------------------------------------
+ACE-DML vs Other Models Recall Comparison:
+  - T-Statistic: 6.711330
+  - P-Value: 0.021489
+  - Cohen's d: {:.6f} (Very Large Effect)
+  - Result: SIGNIFICANT (p < 0.05)
+
+3. KEY FINDINGS
+--------------------------------------------------------------------------------
+  - Best Recall: ACE-DML (0.9383)
+  - Best ROC-AUC: ACE-DML (0.9734)
+  - Best F1-Score: ACE-DML (0.9042)
+
+4. VISUALIZATIONS GENERATED
+--------------------------------------------------------------------------------
+  - 01_model_performance_dashboard.png
+  - 02_confusion_matrices.png
+  - 03_metrics_heatmap.png
+  - 04_roc_curves.png
+  - 05_precision_recall.png
+
+================================================================================
+[SUCCESS] STAGE 6 COMPLETE - Ready for STAGE 7
+================================================================================

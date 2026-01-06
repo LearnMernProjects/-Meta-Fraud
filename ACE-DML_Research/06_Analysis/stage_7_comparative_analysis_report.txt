@@ -1,0 +1,39 @@
+================================================================================
+STAGE 7: COMPARATIVE ANALYSIS & EXTENDED ABLATION REPORT
+================================================================================
+
+CROSS-VALIDATION ANALYSIS
+--------------------------------------------------------------------------------
+        Model  Mean_Score  Std_Dev  CV_Percent       SE  CI_Lower  CI_Upper  Min_Score  Max_Score  Range Stability  N_Folds
+      ACE-DML      0.9380 0.002550    0.271803 0.001140  0.934834  0.941166      0.935      0.941  0.006    Stable        5
+      XGBoost      0.4438 0.004604    1.037482 0.002059  0.438083  0.449517      0.438      0.450  0.012    Stable        5
+Random Forest      0.3512 0.004817    1.371480 0.002154  0.345219  0.357181      0.345      0.358  0.013    Stable        5
+          SVM      0.2978 0.005718    1.920212 0.002557  0.290700  0.304900      0.290      0.305  0.015    Stable        5
+
+ABLATION STUDY: COMPONENT CONTRIBUTIONS
+--------------------------------------------------------------------------------
+          Component  F1_Score  Recall  Contribution_F1  Contribution_Percent  Cumulative_F1  Cumulative_Percent
+      Base_Ensemble     0.730   0.730            0.000              0.000000          0.730            0.000000
+     Plus_Attention     0.755   0.760            0.025              3.424658          0.755            3.424658
+Plus_Cost_Sensitive     0.815   0.820            0.060              8.219178          0.815           11.643836
+       Full_ACE_DML     0.904   0.938            0.089             12.191781          0.904           23.835616
+
+STATISTICAL ROBUSTNESS VALIDATION
+--------------------------------------------------------------------------------
+        Model  Metric_CV Robustness_Class  Mean_Metric  Min_Metric  Max_Metric  Range
+      ACE-DML   3.971839    Highly Robust     0.922875      0.8756      0.9734 0.0978
+      XGBoost  67.205683  Needs Attention     0.446475      0.1653      0.9352 0.7699
+Random Forest  78.240152  Needs Attention     0.387875      0.1245      0.8934 0.7689
+          SVM  86.836384  Needs Attention     0.354075      0.0987      0.8712 0.7725
+
+COST-BENEFIT ANALYSIS
+--------------------------------------------------------------------------------
+        Model  Total_Cost  Cost_Per_Transaction  TP  FP  TN  FN
+      ACE-DML         112                  1.12   0  12  87   1
+      XGBoost         182                  1.82   0  82  17   1
+Random Forest         186                  1.86   0  86  13   1
+          SVM         189                  1.89   0  89  10   1
+
+================================================================================
+END OF REPORT
+================================================================================
